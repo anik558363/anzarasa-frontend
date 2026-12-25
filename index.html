@@ -44,41 +44,36 @@
     </div>
   </div>
 
-  <header class="sticky-top bg-white shadow-sm anz-header">
+<header class="sticky-top bg-white shadow-sm anz-header">
     <nav class="navbar navbar-expand-lg py-2">
       <div class="container anz-header__inner">
-        <a class="navbar-brand d-flex align-items-center gap-2 me-0" href="#">
-          <svg class="anz-logo-svg" width="44" height="36" viewBox="0 0 48 38" fill="none" aria-hidden="true">
-            <path d="M6 32C6 16 14 7 24 7C34 7 42 16 42 32" stroke="#a68232" stroke-width="2.4"
-              stroke-linecap="round" />
-            <path d="M13 32C13 20 18 11 24 7C30 11 35 20 35 32" stroke="#a68232" stroke-width="2"
-              stroke-linecap="round" />
+        <a class="navbar-brand d-flex align-items-center gap-2 me-lg-4 flex-shrink-0" href="#">
+          <svg class="anz-logo-svg" width="42" height="34" viewBox="0 0 48 38" fill="none" aria-hidden="true">
+            <path d="M6 32C6 16 14 7 24 7C34 7 42 16 42 32" stroke="#a68232" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M13 32C13 20 18 11 24 7C30 11 35 20 35 32" stroke="#a68232" stroke-width="2" stroke-linecap="round" />
             <path d="M24 7V32" stroke="#a68232" stroke-width="1.8" stroke-linecap="round" />
           </svg>
           <span class="brand-name">ANZARASA</span>
         </a>
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
-          aria-label="Toggle navigation">
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
 
         <div class="collapse navbar-collapse" id="mainNav">
-          <ul class="navbar-nav mx-auto align-items-lg-center gap-lg-3">
+          <ul class="navbar-nav mx-lg-auto align-items-lg-center gap-lg-1 gap-xl-2">
             <li class="nav-item">
               <a class="nav-link active-pill" href="#" data-i18n="nav_home">Home</a>
             </li>
             <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#categories" data-bs-toggle="dropdown"
-                data-i18n="nav_men">Men</a>
+              <a class="nav-link dropdown-toggle" href="#categories" data-bs-toggle="dropdown" data-i18n="nav_men">Men</a>
               <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="#best-sellers" data-i18n="nav_thobes">Thobes</a></li>
                 <li><a class="dropdown-item" href="#hot-deals" data-i18n="nav_bishts">Bishts</a></li>
               </ul>
             </li>
             <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#categories" data-bs-toggle="dropdown"
-                data-i18n="nav_women">Women</a>
+              <a class="nav-link dropdown-toggle" href="#categories" data-bs-toggle="dropdown" data-i18n="nav_women">Women</a>
               <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="#best-sellers" data-i18n="nav_abayas">Abayas</a></li>
                 <li><a class="dropdown-item" href="#hot-deals" data-i18n="nav_hijabs">Hijabs &amp; Sets</a></li>
@@ -95,10 +90,9 @@
             </li>
           </ul>
 
-          <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+          <div class="anz-header__actions d-flex align-items-center gap-2 gap-xl-3 mt-3 mt-lg-0 ms-lg-3 flex-shrink-0">
             <form class="anz-search" onsubmit="return false;">
-              <input id="searchInput" type="search" class="anz-search__input" placeholder="Search for products..."
-                data-i18n-placeholder="search_placeholder" />
+              <input id="searchInput" type="search" class="anz-search__input" placeholder="Search for products..." data-i18n-placeholder="search_placeholder" />
               <button class="anz-search__btn" type="button" aria-label="Search">
                 <i class="bi bi-search"></i>
               </button>
@@ -108,8 +102,7 @@
               <i class="bi bi-person"></i>
             </a>
 
-            <button type="button" class="anz-icon-link position-relative" id="cartBtn" data-bs-toggle="offcanvas"
-              data-bs-target="#cartOffcanvas" aria-label="Cart">
+            <button type="button" class="anz-icon-link position-relative pe-1" id="cartBtn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-label="Cart">
               <i class="bi bi-cart3"></i>
               <span class="cart-badge" id="cartCount">0</span>
             </button>
@@ -198,10 +191,10 @@
     </div>
   </section>
 
-  <section id="categories" class="py-5">
+ <section id="categories" class="py-5">
     <div class="container">
       <div class="row g-3">
-        <div class="col-md-4">
+        <div class="col-12 col-md-6 col-lg-4">
           <div class="cat-card">
             <img src="assets/images/categories/men.jpg" alt="Men's Thobes" class="cat-card__img" />
             <div class="cat-overlay">
@@ -215,7 +208,7 @@
           </div>
         </div>
 
-        <div class="col-md-4">
+        <div class="col-12 col-md-6 col-lg-4">
           <div class="cat-card">
             <img src="assets/images/categories/women.jpg" alt="Women's Abayas" class="cat-card__img" />
             <div class="cat-overlay">
@@ -229,8 +222,8 @@
           </div>
         </div>
 
-        <div class="col-md-4">
-          <div class="cat-card">
+        <div class="col-12 col-md-12 col-lg-4">
+          <div class="cat-card cat-card--wide-tablet">
             <img src="assets/images/categories/kids.jpg" alt="Kids Collection" class="cat-card__img" />
             <div class="cat-overlay">
               <h3 class="cat-card__title" data-i18n="cat_kids">Kids Collection</h3>
