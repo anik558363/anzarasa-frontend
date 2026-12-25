@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic White Thobe — Anzarasa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+    <link id="bootstrap-css" rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+    <!-- Topbar -->
+    <div class="anz-topbar">
+        <div class="anz-topbar__inner">
+            <div class="anz-topbar__features">
+                <span class="anz-topbar__item">
+                    <i class="bi bi-truck" aria-hidden="true"></i>
+                    <span data-i18n="top_quality">Premium Quality</span>
+                </span>
+                <span class="anz-topbar__divider" aria-hidden="true">|</span>
+                <span class="anz-topbar__item">
+                    <i class="bi bi-shield-check" aria-hidden="true"></i>
+                    <span data-i18n="top_payment">Secure Payment</span>
+                </span>
+                <span class="anz-topbar__divider" aria-hidden="true">|</span>
+                <span class="anz-topbar__item">
+                    <i class="bi bi-headset" aria-hidden="true"></i>
+                    <span data-i18n="top_support">Dedicated Support</span>
+                </span>
+            </div>
+
+            <div class="anz-lang-switch" role="group" aria-label="Language switcher">
+                <button type="button" class="anz-lang-switch__btn is-active" data-lang="en">English</button>
+                <span class="anz-lang-switch__sep">|</span>
+                <button type="button" class="anz-lang-switch__btn" data-lang="ar">العربية</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky-top bg-white shadow-sm anz-header">
+        <nav class="navbar navbar-expand-lg py-2">
+            <div class="container anz-header__inner">
+                <a class="navbar-brand d-flex align-items-center gap-2 me-lg-4 flex-shrink-0" href="index.html">
+                    <svg class="anz-logo-svg" width="42" height="34" viewBox="0 0 48 38" fill="none" aria-hidden="true">
+                        <path d="M6 32C6 16 14 7 24 7C34 7 42 16 42 32" stroke="#a68232" stroke-width="2.4"
+                            stroke-linecap="round" />
+                        <path d="M13 32C13 20 18 11 24 7C30 11 35 20 35 32" stroke="#a68232" stroke-width="2"
+                            stroke-linecap="round" />
+                        <path d="M24 7V32" stroke="#a68232" stroke-width="1.8" stroke-linecap="round" />
+                    </svg>
+                    <span class="brand-name">ANZARASA</span>
+                </a>
+
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-lg-auto align-items-lg-center gap-lg-1 gap-xl-2">
+                        <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active-pill" href="index.html#categories"
+                                data-bs-toggle="dropdown" data-i18n="nav_men">Men</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="index.html#best-sellers"
+                                        data-i18n="nav_thobes">Thobes</a></li>
+                                <li><a class="dropdown-item" href="index.html#hot-deals"
+                                        data-i18n="nav_bishts">Bishts</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="index.html#categories" data-bs-toggle="dropdown"
+                                data-i18n="nav_women">Women</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="index.html#best-sellers"
+                                        data-i18n="nav_abayas">Abayas</a></li>
+                                <li><a class="dropdown-item" href="index.html#hot-deals" data-i18n="nav_hijabs">Hijabs
+                                        &amp; Sets</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="index.html#categories"
+                                data-i18n="nav_kids">Kids</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.html#testimonials"
+                                data-i18n="nav_about">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#footer" data-i18n="nav_contact">Contact Us</a>
+                        </li>
+                    </ul>
+
+                    <div
+                        class="anz-header__actions d-flex align-items-center gap-2 gap-xl-3 mt-3 mt-lg-0 ms-lg-3 flex-shrink-0">
+                        <form class="anz-search" onsubmit="return false;">
+                            <input id="searchInput" type="search" class="anz-search__input"
+                                placeholder="Search for products..." data-i18n-placeholder="search_placeholder" />
+                            <button class="anz-search__btn" type="button" aria-label="Search">
+                                <i class="bi bi-search"></i>
+                            </button>
+                        </form>
+
+                        <a href="#" class="anz-icon-link" aria-label="Account"><i class="bi bi-person"></i></a>
+
+                        <button type="button" class="anz-icon-link position-relative pe-1" id="cartBtn"
+                            data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-label="Cart">
+                            <i class="bi bi-cart3"></i>
+                            <span class="cart-badge" id="cartCount">0</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="py-4 py-lg-5 anz-pdp-page">
+        <div class="container">
+            <!-- Breadcrumb -->
+            <nav aria-label="breadcrumb" class="mb-3">
+                <ol class="breadcrumb small mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="index.html#categories">Men's Thobes</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Classic White Thobe</li>
+                </ol>
+            </nav>
+
+            <!-- Top Product Box (scoped for wishlist) -->
+            <div class="row g-4 bg-white border rounded-4 p-0  p-lg-4 mb-4 anz-pdp-box product-item"
+                data-title="Classic White Thobe">
+                <!-- Gallery -->
+                <div class="col-lg-5">
+                    <div class="d-flex flex-column-reverse flex-sm-row gap-3">
+                        <div class="d-flex flex-row flex-sm-column gap-2 anz-pdp-thumbs" id="pdpThumbs">
+                            <button type="button" class="anz-pdp-thumb is-active"
+                                data-src="assets/images/products/p1.jpg" aria-label="Image 1">
+                                <img src="assets/images/products/p1.jpg" alt="Classic White Thobe view 1" />
+                            </button>
+                            <button type="button" class="anz-pdp-thumb" data-src="assets/images/products/p2.jpg"
+                                aria-label="Image 2">
+                                <img src="assets/images/products/p2.jpg" alt="Classic White Thobe view 2" />
+                            </button>
+                            <button type="button" class="anz-pdp-thumb" data-src="assets/images/products/p3.jpg"
+                                aria-label="Image 3">
+                                <img src="assets/images/products/p3.jpg" alt="Classic White Thobe view 3" />
+                            </button>
+                            <button type="button" class="anz-pdp-thumb" data-src="assets/images/products/p4.jpg"
+                                aria-label="Image 4">
+                                <img src="assets/images/products/p4.jpg" alt="Classic White Thobe view 4" />
+                            </button>
+                        </div>
+
+                        <div
+                            class="flex-grow-1 position-relative border rounded-3 overflow-hidden bg-light anz-pdp-stage">
+                            <span class="deal-badge">-20%</span>
+                            <button type="button" class="wishlist-btn" aria-label="Add Classic White Thobe to wishlist">
+                                <i class="bi bi-heart" aria-hidden="true"></i>
+                            </button>
+                            <img id="pdpMainImg" src="assets/images/products/p1.jpg" alt="Classic White Thobe" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Info & Actions -->
+                <div class="col-lg-7">
+                    <div class="d-flex flex-wrap align-items-center gap-2 small mb-2">
+                        <span class="badge rounded-pill bg-success-subtle text-success border border-success-subtle">In
+                            Stock: 18</span>
+                        <span class="badge rounded-pill bg-light text-dark border">Men's Thobes</span>
+                        <span class="badge rounded-pill bg-light text-dark border">SKU: ANZ-TH-240</span>
+                    </div>
+
+                    <h1 class="h2 fw-bold mb-2">Classic White Thobe</h1>
+
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                        <span class="fs-3 fw-bold text-gold">SAR 240</span>
+                        <span class="text-muted text-decoration-line-through">SAR 300</span>
+                        <span class="badge bg-warning-subtle text-dark border border-warning-subtle">Save SAR 60
+                            (20%)</span>
+                    </div>
+
+                    <div class="rating small mb-3" aria-label="4.5 out of 5 stars">
+                        <i class="bi bi-star-fill" aria-hidden="true"></i>
+                        <i class="bi bi-star-fill" aria-hidden="true"></i>
+                        <i class="bi bi-star-fill" aria-hidden="true"></i>
+                        <i class="bi bi-star-fill" aria-hidden="true"></i>
+                        <i class="bi bi-star-half" aria-hidden="true"></i>
+                        <span class="text-muted ms-1">(42 verified reviews)</span>
+                    </div>
+
+                    <p class="text-muted small mb-4">
+                        Crisp Saudi tailoring with breathable, wrinkle-resistant weave. Designed for Jumu'ah, Eid,
+                        Majlis, and
+                        all-day comfort across Riyadh, Jeddah, Dammam, and all KSA regions.
+                    </p>
+
+                    <!-- Color -->
+                    <div class="mb-3">
+                        <div class="small fw-semibold mb-2">Color: <span id="pdpColorLabel" class="text-gold">Pure
+                                White</span></div>
+                        <div class="d-flex flex-wrap gap-2" id="pdpColors">
+                            <button type="button" class="anz-swatch is-active" data-color="Pure White"
+                                style="--swatch:#f7f6f2" aria-label="Pure White"></button>
+                            <button type="button" class="anz-swatch" data-color="Ivory Cream" style="--swatch:#e8dcc5"
+                                aria-label="Ivory Cream"></button>
+                            <button type="button" class="anz-swatch" data-color="Sandstone" style="--swatch:#c8b69b"
+                                aria-label="Sandstone"></button>
+                            <button type="button" class="anz-swatch" data-color="Obsidian" style="--swatch:#1f1c19"
+                                aria-label="Obsidian"></button>
+                        </div>
+                    </div>
+
+                    <!-- Size header -->
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-1 mb-2">
+                        <span class="small fw-semibold">Size: <span id="pdpSizeLabel" class="text-gold">56</span></span>
+                        <span class="small text-muted">Fit guide (KSA)</span>
+                    </div>
+
+                    <!-- Quantity + Live Subtotal -->
+                    <div class="anz-qty-box mb-3" data-max-qty="18" data-unit-price="240">
+                        <div class="d-flex align-items-center justify-content-between small mb-2">
+                            <span class="fw-semibold text-dark">Quantity</span>
+                            <span class="text-muted">
+                                Subtotal: <strong id="pdpLiveSubtotal" class="text-gold">SAR 240</strong>
+                            </span>
+                        </div>
+
+                        <div class="row g-2 align-items-stretch">
+                            <div class="col-12 col-sm-5 col-md-4">
+                                <div class="anz-stepper" role="group" aria-label="Quantity selector">
+                                    <button type="button" class="anz-stepper__btn" id="pdpQtyMinus"
+                                        aria-label="Decrease quantity">
+                                        <i class="bi bi-dash-lg" aria-hidden="true"></i>
+                                    </button>
+                                    <input type="text" class="anz-stepper__input" id="pdpQtyInput" value="1"
+                                        inputmode="numeric" readonly />
+                                    <button type="button" class="anz-stepper__btn" id="pdpQtyPlus"
+                                        aria-label="Increase quantity">
+                                        <i class="bi bi-plus-lg" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-sm-7 col-md-8">
+                                <div class="d-flex gap-2 h-100">
+                                    <button type="button" class="btn btn-dark flex-fill anz-pdp-cta"
+                                        id="pdpAddToCartBtn" data-product="Classic White Thobe" data-price="240">
+                                        <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                                        <span>Add to Cart</span>
+                                    </button>
+                                    <button type="button" class="btn btn-gold flex-fill fw-semibold anz-pdp-cta"
+                                        id="pdpOrderNowBtn">
+                                        Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a id="pdpWhatsappOrder" href="https://wa.me/966500000000" target="_blank" rel="noopener"
+                        class="btn btn-success w-100 py-2 fw-semibold anz-wa-order-btn mb-3">
+                        <i class="bi bi-whatsapp me-1"></i>
+                        <span>WhatsApp Order</span>
+                        <span class="anz-wa-phone d-none d-sm-inline"> | +966 50 000 0000</span>
+                    </a>
+
+                    <!-- Mini Trust Meta -->
+                    <div class="row g-2 small text-muted pt-2 border-top">
+                        <div class="col-6"><i class="bi bi-shield-check text-gold me-1"></i> Secure Checkout</div>
+                        <div class="col-6"><i class="bi bi-truck text-gold me-1"></i> KSA Express Delivery</div>
+                        <div class="col-6"><i class="bi bi-arrow-repeat text-gold me-1"></i> 7-Day Easy Exchange</div>
+                        <div class="col-6"><i class="bi bi-patch-check text-gold me-1"></i> Authentic Tailoring</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabs Box -->
+            <div class="bg-white border rounded-4  p-lg-4 mb-4">
+                <ul class="nav nav-tabs anz-pdp-tabs mb-3" id="pdpTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active fw-semibold" data-bs-toggle="tab" data-bs-target="#tabDesc"
+                            type="button" role="tab">Description</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link fw-semibold" data-bs-toggle="tab" data-bs-target="#tabReviews"
+                            type="button" role="tab">Reviews (42)</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link fw-semibold" data-bs-toggle="tab" data-bs-target="#tabReturns"
+                            type="button" role="tab">Return Policy</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content small text-muted">
+                    <div class="tab-pane fade show active" id="tabDesc" role="tabpanel">
+                        <h2 class="h6 text-dark fw-bold mb-2">Classic White Thobe — Tailored Modest Craftsmanship</h2>
+                        <p>Crafted for everyday elegance and special occasions, this thobe holds its crisp drape without
+                            feeling heavy in warm weather.</p>
+                        <h3 class="h6 text-dark fw-bold mt-3 mb-2">Key Features</h3>
+                        <ul class="mb-3">
+                            <li>Breathable, soft-touch fabric blend with minimal creasing</li>
+                            <li>Reinforced collar, placket, and cuff stitching</li>
+                            <li>Side seam pockets for practical daily carry</li>
+                            <li>Available in sizes 52 to 60</li>
+                        </ul>
+                        <h3 class="h6 text-dark fw-bold mb-1">Order &amp; Delivery</h3>
+                        <p class="mb-0">Fast dispatch across Riyadh, Jeddah, Dammam, and all KSA regions.</p>
+                    </div>
+
+                    <div class="tab-pane fade" id="tabReviews" role="tabpanel">
+                        <div class="border-bottom pb-2 mb-2">
+                            <div class="fw-semibold text-dark">Tariq M. — Riyadh</div>
+                            <div class="rating small mb-1">★★★★★</div>
+                            <p class="mb-0">Fabric stays crisp after washing and the fit is spot-on.</p>
+                        </div>
+                        <div>
+                            <div class="fw-semibold text-dark">Faisal A. — Jeddah</div>
+                            <div class="rating small mb-1">★★★★★</div>
+                            <p class="mb-0">Delivered in two days. Great stitching quality.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="tabReturns" role="tabpanel">
+                        <p class="mb-0">Unworn items with original tags and packaging can be exchanged or returned
+                            within 7 days of delivery.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Products -->
+            <section class="mb-2" id="relatedProducts">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h5 fw-bold mb-0">Related Products</h2>
+                    <a href="index.html#best-sellers" class="btn btn-sm btn-outline-secondary">View All</a>
+                </div>
+                <div class="row g-3" id="productGrid">
+
+                    <div class="col-6 col-lg-3 product-item" data-title="Classic White Thobe">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-thumb position-relative">
+                                <button type="button" class="wishlist-btn"
+                                    aria-label="Add Classic White Thobe to wishlist">
+                                    <i class="bi bi-heart" aria-hidden="true"></i>
+                                </button>
+                                <img src="assets/images/products/p1.jpg" alt="Classic White Thobe" />
+                            </div>
+                            <div class="p-3 mt-auto text-center">
+                                <div class="product-title text-truncate mb-1">Classic White Thobe</div>
+                                <div class="price-text mb-1">SAR 240</div>
+                                <div class="rating mb-3" aria-label="4.5 out of 5 stars">
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-half" aria-hidden="true"></i>
+                                </div>
+                                <button type="button" class="btn btn-dark-cta add-to-cart"
+                                    data-product="Classic White Thobe" data-price="240">
+                                    <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                                    <span data-i18n="add_to_cart">Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3 product-item" data-title="Embroidered Black Abaya">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-thumb position-relative">
+                                <button type="button" class="wishlist-btn"
+                                    aria-label="Add Embroidered Black Abaya to wishlist">
+                                    <i class="bi bi-heart" aria-hidden="true"></i>
+                                </button>
+                                <img src="assets/images/products/p2.jpg" alt="Embroidered Black Abaya" />
+                            </div>
+                            <div class="p-3 mt-auto text-center">
+                                <div class="product-title text-truncate mb-1">Embroidered Black Abaya</div>
+                                <div class="price-text mb-1">SAR 380</div>
+                                <div class="rating mb-3" aria-label="5 out of 5 stars">
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                </div>
+                                <button type="button" class="btn btn-dark-cta add-to-cart"
+                                    data-product="Embroidered Black Abaya" data-price="380">
+                                    <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                                    <span data-i18n="add_to_cart">Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3 product-item" data-title="Junior Royal Thobe">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-thumb position-relative">
+                                <button type="button" class="wishlist-btn"
+                                    aria-label="Add Junior Royal Thobe to wishlist">
+                                    <i class="bi bi-heart" aria-hidden="true"></i>
+                                </button>
+                                <img src="assets/images/products/p3.jpg" alt="Junior Royal Thobe" />
+                            </div>
+                            <div class="p-3 mt-auto text-center">
+                                <div class="product-title text-truncate mb-1">Junior Royal Thobe</div>
+                                <div class="price-text mb-1">SAR 145</div>
+                                <div class="rating mb-3" aria-label="4.5 out of 5 stars">
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-half" aria-hidden="true"></i>
+                                </div>
+                                <button type="button" class="btn btn-dark-cta add-to-cart"
+                                    data-product="Junior Royal Thobe" data-price="145">
+                                    <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                                    <span data-i18n="add_to_cart">Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3 product-item" data-title="Dusty Mauve Kids Dress">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-thumb position-relative">
+                                <button type="button" class="wishlist-btn"
+                                    aria-label="Add Dusty Mauve Kids Dress to wishlist">
+                                    <i class="bi bi-heart" aria-hidden="true"></i>
+                                </button>
+                                <img src="assets/images/products/p4.jpg" alt="Dusty Mauve Kids Dress" />
+                            </div>
+                            <div class="p-3 mt-auto text-center">
+                                <div class="product-title text-truncate mb-1">Dusty Mauve Kids Dress</div>
+                                <div class="price-text mb-1">SAR 160</div>
+                                <div class="rating mb-3" aria-label="4 out of 5 stars">
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                                    <i class="bi bi-star" aria-hidden="true"></i>
+                                </div>
+                                <button type="button" class="btn btn-dark-cta add-to-cart"
+                                    data-product="Dusty Mauve Kids Dress" data-price="160">
+                                    <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                                    <span data-i18n="add_to_cart">Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="site-footer text-light pt-4">
+        <div class="container pb-3">
+            <div class="row g-0 anz-footer__grid">
+                <div class="col-lg-3 anz-footer__col">
+                    <div class="anz-footer__brand">
+                        <svg class="anz-logo-svg mb-1" width="56" height="44" viewBox="0 0 48 38" fill="none"
+                            aria-hidden="true">
+                            <path d="M6 32C6 16 14 7 24 7C34 7 42 16 42 32" stroke="#a68232" stroke-width="2.4"
+                                stroke-linecap="round" />
+                            <path d="M13 32C13 20 18 11 24 7C30 11 35 20 35 32" stroke="#a68232" stroke-width="2"
+                                stroke-linecap="round" />
+                            <path d="M24 7V32" stroke="#a68232" stroke-width="1.8" stroke-linecap="round" />
+                        </svg>
+                        <div class="brand-name text-gold fs-2 lh-1 mb-1">ANZARASA</div>
+                        <p class="small text-light-emphasis mb-0" data-i18n="footer_tagline">Modest Fashion for a Better
+                            You</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2 anz-footer__col">
+                    <h6 class="text-white fw-semibold mb-3" data-i18n="footer_quick_links">Quick Links</h6>
+                    <ul class="list-unstyled small footer-links mb-0">
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="index.html#categories" data-i18n="cat_men">Men's Thobes</a></li>
+                        <li><a href="index.html#categories" data-i18n="cat_women">Women's Abayas</a></li>
+                        <li><a href="index.html#categories" data-i18n="cat_kids">Kids Collection</a></li>
+                        <li><a href="index.html#testimonials" data-i18n="nav_about">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-2 anz-footer__col">
+                    <h6 class="text-white fw-semibold mb-3" data-i18n="footer_care">Customer Care</h6>
+                    <ul class="list-unstyled small footer-links mb-0">
+                        <li><a href="#footer" data-i18n="nav_contact">Contact Us</a></li>
+                        <li><a href="#footer" data-i18n="footer_shipping">Shipping Policy</a></li>
+                        <li><a href="#footer" data-i18n="footer_returns">Return Policy</a></li>
+                        <li><a href="#footer" data-i18n="footer_faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 anz-footer__col">
+                    <h6 class="text-white fw-semibold mb-1" data-i18n="footer_connect">Stay Connected</h6>
+                    <div class="small text-gold mb-3" data-i18n="footer_follow">Follow Us</div>
+                    <div class="d-flex align-items-center gap-2 anz-social-row">
+                        <a href="#" class="anz-social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="anz-social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="anz-social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="anz-social-btn" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 anz-footer__col">
+                    <div class="anz-whatsapp-inline d-flex align-items-center gap-3 pt-4">
+                        <i class="bi bi-whatsapp anz-whatsapp-icon" aria-hidden="true"></i>
+                        <div>
+                            <div class="small fw-medium text-white lh-sm mb-2" data-i18n="footer_whatsapp">Chat with
+                                Us<br />on
+                                WhatsApp</div>
+                            <a href="https://wa.me/966500000000" target="_blank" rel="noopener"
+                                class="btn btn-sm btn-gold px-3">
+                                <span data-i18n="nav_contact">Contact Us</span> &rarr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="anz-footer__bottom py-3 small">
+            <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <span data-i18n="footer_rights">&copy; 2026 Anzarasa. All Rights Reserved.</span>
+                <span class="d-inline-flex align-items-center gap-2">
+                    <span data-i18n="footer_trust_note">Your Trusted Modest Fashion Store in Saudi Arabia</span>
+                    <span class="anz-ksa-badge" aria-label="Saudi Arabia">KSA</span>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title" id="cartOffcanvasLabel">Shopping Cart</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div id="cartItemsList" class="flex-grow-1 small"></div>
+            <div class="border-top pt-3 mt-3">
+                <div class="d-flex justify-content-between fw-bold mb-3">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">SAR 0</span>
+                </div>
+                <button type="button" class="btn btn-gold w-100" id="clearCartBtn">Clear Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cartToast" class="toast align-items-center text-bg-dark border-0" role="alert">
+            <div class="d-flex">
+                <div class="toast-body" id="toastMessage">Added to cart</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/pdp.js"></script>
+</body>
+
+</html>
