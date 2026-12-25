@@ -1233,3 +1233,58 @@ html[dir="rtl"] .cat-card__img {
     padding: 5px 10px;
   }
 }
+
+
+
+/* RTL Hero: keep Arabic text on the right, push subject/focal area left */
+html[dir="rtl"] .anz-hero__slide > .container {
+  display: flex;
+  justify-content: flex-start;
+}
+
+html[dir="rtl"] .anz-hero__content {
+  position: relative;
+  z-index: 3;
+  max-width: 460px;
+  text-align: right;
+  padding: 28px 32px;
+  border-radius: 14px;
+  background: linear-gradient(
+    270deg,
+    rgba(248, 243, 234, 0.94) 0%,
+    rgba(248, 243, 234, 0.82) 72%,
+    rgba(248, 243, 234, 0.25) 100%
+  );
+}
+
+html[dir="rtl"] .anz-hero__bg {
+  object-position: 18% 18%;
+}
+
+/* RTL Carousel nav spacing */
+html[dir="rtl"] .anz-hero__nav {
+  inset-inline: auto 24px;
+  gap: 10px;
+}
+
+/* RTL Category cards: protect text column from overlapping people */
+html[dir="rtl"] .cat-overlay {
+  width: 58%;
+  align-items: flex-start;
+  text-align: right;
+  padding: 18px 20px;
+  background: linear-gradient(
+    270deg,
+    rgba(248, 243, 234, 0.97) 0%,
+    rgba(248, 243, 234, 0.88) 70%,
+    rgba(248, 243, 234, 0) 100%
+  );
+}
+
+html[dir="rtl"] .cat-card__img {
+  object-position: 15% 18%;
+}
+
+html[dir="rtl"] .cat-card__sub {
+  max-width: 100%;
+}
