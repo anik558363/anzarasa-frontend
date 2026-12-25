@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anzarasa — Modest Fashion for a Better You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link id="bootstrap-css" rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <div class="anz-topbar">
+    <div class="anz-topbar__inner">
+      <div class="anz-topbar__features">
+        <span class="anz-topbar__item">
+          <i class="bi bi-truck" aria-hidden="true"></i>
+          <span data-i18n="top_quality">Premium Quality</span>
+        </span>
+        <span class="anz-topbar__divider" aria-hidden="true">|</span>
+        <span class="anz-topbar__item">
+          <i class="bi bi-shield-check" aria-hidden="true"></i>
+          <span data-i18n="top_payment">Secure Payment</span>
+        </span>
+        <span class="anz-topbar__divider" aria-hidden="true">|</span>
+        <span class="anz-topbar__item">
+          <i class="bi bi-headset" aria-hidden="true"></i>
+          <span data-i18n="top_support">Dedicated Support</span>
+        </span>
+      </div>
+
+      <div class="anz-lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="anz-lang-switch__btn is-active" data-lang="en">English</button>
+        <span class="anz-lang-switch__sep">|</span>
+        <button type="button" class="anz-lang-switch__btn" data-lang="ar">العربية</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="sticky-top bg-white shadow-sm anz-header">
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container anz-header__inner">
+        <a class="navbar-brand d-flex align-items-center gap-2 me-0" href="#">
+          <svg class="anz-logo-svg" width="44" height="36" viewBox="0 0 48 38" fill="none" aria-hidden="true">
+            <path d="M6 32C6 16 14 7 24 7C34 7 42 16 42 32" stroke="#a68232" stroke-width="2.4"
+              stroke-linecap="round" />
+            <path d="M13 32C13 20 18 11 24 7C30 11 35 20 35 32" stroke="#a68232" stroke-width="2"
+              stroke-linecap="round" />
+            <path d="M24 7V32" stroke="#a68232" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <span class="brand-name">ANZARASA</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link active-pill" href="#" data-i18n="nav_home">Home</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#categories" data-bs-toggle="dropdown"
+                data-i18n="nav_men">Men</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#best-sellers" data-i18n="nav_thobes">Thobes</a></li>
+                <li><a class="dropdown-item" href="#hot-deals" data-i18n="nav_bishts">Bishts</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#categories" data-bs-toggle="dropdown"
+                data-i18n="nav_women">Women</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#best-sellers" data-i18n="nav_abayas">Abayas</a></li>
+                <li><a class="dropdown-item" href="#hot-deals" data-i18n="nav_hijabs">Hijabs &amp; Sets</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#categories" data-i18n="nav_kids">Kids</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimonials" data-i18n="nav_about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#footer" data-i18n="nav_contact">Contact Us</a>
+            </li>
+          </ul>
+
+          <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+            <form class="anz-search" onsubmit="return false;">
+              <input id="searchInput" type="search" class="anz-search__input" placeholder="Search for products..."
+                data-i18n-placeholder="search_placeholder" />
+              <button class="anz-search__btn" type="button" aria-label="Search">
+                <i class="bi bi-search"></i>
+              </button>
+            </form>
+
+            <a href="#" class="anz-icon-link" aria-label="Account">
+              <i class="bi bi-person"></i>
+            </a>
+
+            <button type="button" class="anz-icon-link position-relative" id="cartBtn" data-bs-toggle="offcanvas"
+              data-bs-target="#cartOffcanvas" aria-label="Cart">
+              <i class="bi bi-cart3"></i>
+              <span class="cart-badge" id="cartCount">0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section id="heroCarousel" class="carousel slide anz-hero" data-bs-ride="carousel" data-bs-interval="5500">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="anz-hero__slide">
+          <img src="assets/images/hero/family-banner.jpg" alt="Modest family collection" class="anz-hero__bg" />
+          <div class="container position-relative">
+            <div class="anz-hero__content">
+              <h1 class="anz-hero__title" data-i18n="hero_title">Modest Fashion for a Better You</h1>
+              <span class="anz-hero__rule" aria-hidden="true"></span>
+              <p class="anz-hero__sub" data-i18n="hero_sub">Premium Thobes, Elegant Abayas and Stylish Kids Wear</p>
+              <a href="#best-sellers" class="btn btn-gold anz-hero__cta">
+                <span data-i18n="shop_now">Shop Now</span>
+                <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="anz-hero__slide">
+          <img src="assets/images/hero/man-banner.jpeg" alt="Timeless Saudi thobes collection" class="anz-hero__bg" />
+          <div class="container position-relative">
+            <div class="anz-hero__content">
+              <h2 class="anz-hero__title" data-i18n="hero_slide2_title">Timeless Saudi Thobes</h2>
+              <span class="anz-hero__rule" aria-hidden="true"></span>
+              <p class="anz-hero__sub" data-i18n="hero_slide2_sub">Crisp Tailoring, Breathable Fabric &amp; All-Day
+                Comfort</p>
+              <a href="#categories" class="btn btn-gold anz-hero__cta">
+                <span data-i18n="shop_now">Shop Now</span>
+                <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="anz-hero__slide">
+          <img src="assets/images/hero/woman-banner.jpeg" alt="Graceful evening abayas collection"
+            class="anz-hero__bg" />
+          <div class="container position-relative">
+            <div class="anz-hero__content">
+              <h2 class="anz-hero__title" data-i18n="hero_slide3_title">Graceful Evening Abayas</h2>
+              <span class="anz-hero__rule" aria-hidden="true"></span>
+              <p class="anz-hero__sub" data-i18n="hero_slide3_sub">Hand-Finished Embroidery for Eid, Majlis &amp;
+                Gatherings</p>
+              <a href="#best-sellers" class="btn btn-gold anz-hero__cta">
+                <span data-i18n="shop_now">Shop Now</span>
+                <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="anz-hero__nav">
+      <button class="anz-hero__nav-btn" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"
+        aria-label="Previous slide">
+        <i class="bi bi-arrow-left" aria-hidden="true"></i>
+      </button>
+
+      <div class="carousel-indicators anz-hero__indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <span class="anz-hero__counter" id="heroCounter">01 / 03</span>
+
+      <button class="anz-hero__nav-btn" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"
+        aria-label="Next slide">
+        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+      </button>
+    </div>
+  </section>
+
+  <section id="categories" class="py-5">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="cat-card">
+            <img src="assets/images/categories/men.jpg" alt="Men's Thobes" class="cat-card__img" />
+            <div class="cat-overlay">
+              <h3 class="cat-card__title" data-i18n="cat_men">Men's Thobes</h3>
+              <p class="cat-card__sub" data-i18n="cat_men_sub">Timeless Elegance for Modern Men</p>
+              <a href="#best-sellers" class="btn btn-gold cat-card__btn">
+                <span data-i18n="shop_now">Shop Now</span>
+                <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="cat-card">
+            <img src="assets/images/categories/women.jpg" alt="Women's Abayas" class="cat-card__img" />
+            <div class="cat-overlay">
+              <h3 class="cat-card__title" data-i18n="cat_women">Women's Abayas</h3>
+              <p class="cat-card__sub" data-i18n="cat_women_sub">Graceful &amp; Stylish for Every Occasion</p>
+              <a href="#best-sellers" class="btn btn-gold cat-card__btn">
+                <span data-i18n="shop_now">Shop Now</span>
+                <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="cat-card">
+            <img src="assets/images/categories/kids.jpg" alt="Kids Collection" class="cat-card__img" />
+            <div class="cat-overlay">
+              <h3 class="cat-card__title" data-i18n="cat_kids">Kids Collection</h3>
+              <p class="cat-card__sub" data-i18n="cat_kids_sub">Comfortable &amp; Stylish for Our Little Ones</p>
+              <a href="#best-sellers" class="btn btn-gold cat-card__btn">
+                <span data-i18n="shop_now">Shop Now</span>
+                <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="best-sellers" class="py-4 pb-5">
+    <div class="container">
+      <h2 class="section-heading text-center mb-4" data-i18n="best_sellers">Best Sellers</h2>
+
+      <div class="row g-3" id="productGrid">
+        <div class="col-6 col-lg-3 product-item" data-title="Classic White Thobe">
+          <div class="product-card h-100 d-flex flex-column">
+            <div class="product-thumb position-relative">
+              <button type="button" class="wishlist-btn" aria-label="Add Classic White Thobe to wishlist">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+              </button>
+              <img src="assets/images/products/p1.jpg" alt="Classic White Thobe" />
+            </div>
+            <div class="p-3 mt-auto text-center">
+              <div class="product-title text-truncate mb-1">Classic White Thobe</div>
+              <div class="price-text mb-1">SAR 240</div>
+              <div class="rating mb-3" aria-label="4.5 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-half" aria-hidden="true"></i>
+              </div>
+              <button type="button" class="btn btn-dark-cta add-to-cart" data-product="Classic White Thobe"
+                data-price="240">
+                <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                <span data-i18n="add_to_cart">Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3 product-item" data-title="Embroidered Black Abaya">
+          <div class="product-card h-100 d-flex flex-column">
+            <div class="product-thumb position-relative">
+              <button type="button" class="wishlist-btn" aria-label="Add Embroidered Black Abaya to wishlist">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+              </button>
+              <img src="assets/images/products/p2.jpg" alt="Embroidered Black Abaya" />
+            </div>
+            <div class="p-3 mt-auto text-center">
+              <div class="product-title text-truncate mb-1">Embroidered Black Abaya</div>
+              <div class="price-text mb-1">SAR 380</div>
+              <div class="rating mb-3" aria-label="5 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+              </div>
+              <button type="button" class="btn btn-dark-cta add-to-cart" data-product="Embroidered Black Abaya"
+                data-price="380">
+                <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                <span data-i18n="add_to_cart">Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3 product-item" data-title="Junior Royal Thobe">
+          <div class="product-card h-100 d-flex flex-column">
+            <div class="product-thumb position-relative">
+              <button type="button" class="wishlist-btn" aria-label="Add Junior Royal Thobe to wishlist">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+              </button>
+              <img src="assets/images/products/p3.jpg" alt="Junior Royal Thobe" />
+            </div>
+            <div class="p-3 mt-auto text-center">
+              <div class="product-title text-truncate mb-1">Junior Royal Thobe</div>
+              <div class="price-text mb-1">SAR 145</div>
+              <div class="rating mb-3" aria-label="4.5 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-half" aria-hidden="true"></i>
+              </div>
+              <button type="button" class="btn btn-dark-cta add-to-cart" data-product="Junior Royal Thobe"
+                data-price="145">
+                <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                <span data-i18n="add_to_cart">Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3 product-item" data-title="Dusty Mauve Kids Dress">
+          <div class="product-card h-100 d-flex flex-column">
+            <div class="product-thumb position-relative">
+              <button type="button" class="wishlist-btn" aria-label="Add Dusty Mauve Kids Dress to wishlist">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+              </button>
+              <img src="assets/images/products/p4.jpg" alt="Dusty Mauve Kids Dress" />
+            </div>
+            <div class="p-3 mt-auto text-center">
+              <div class="product-title text-truncate mb-1">Dusty Mauve Kids Dress</div>
+              <div class="price-text mb-1">SAR 160</div>
+              <div class="rating mb-3" aria-label="4 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star" aria-hidden="true"></i>
+              </div>
+              <button type="button" class="btn btn-dark-cta add-to-cart" data-product="Dusty Mauve Kids Dress"
+                data-price="160">
+                <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                <span data-i18n="add_to_cart">Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hot-deals" class="py-4 pb-5">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-2 mb-4">
+        <h2 class="section-heading text-center text-md-start mb-0 flex-grow-1" data-i18n="hot_deals">Hot Deals</h2>
+        <div
+          class="deal-timer d-inline-flex align-items-center justify-content-center gap-2 px-3 py-2 rounded-pill small fw-semibold"
+          id="hotDealTimer" aria-live="polite">
+          <i class="bi bi-clock-history text-gold" aria-hidden="true"></i>
+          <span data-i18n="ends_in">Ends in:</span>
+          <span id="dealCountdown">04:32:18</span>
+        </div>
+      </div>
+
+      <div class="row g-3" id="hotDealsGrid">
+        <div class="col-6 col-lg-3 product-item" data-title="Royal Saudi Bisht">
+          <div class="product-card h-100 d-flex flex-column">
+            <div class="product-thumb position-relative">
+              <span class="deal-badge">-20%</span>
+              <button type="button" class="wishlist-btn" aria-label="Add Royal Saudi Bisht to wishlist">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+              </button>
+              <img src="assets/images/products/p1.jpg" alt="Royal Saudi Bisht" />
+            </div>
+            <div class="p-3 mt-auto text-center">
+              <div class="product-title text-truncate mb-1">Royal Saudi Bisht</div>
+              <div class="d-flex align-items-center justify-content-center gap-2 mb-1">
+                <span class="price-text">SAR 240</span>
+                <span class="price-old small text-muted text-decoration-line-through">SAR 300</span>
+              </div>
+              <div class="rating mb-3" aria-label="4.5 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-half" aria-hidden="true"></i>
+              </div>
+              <button type="button" class="btn btn-dark-cta add-to-cart" data-product="Royal Saudi Bisht"
+                data-price="240">
+                <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                <span data-i18n="add_to_cart">Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3 product-item" data-title="Gold Trim Evening Abaya">
+          <div class="product-card h-100 d-flex flex-column">
+            <div class="product-thumb position-relative">
+              <span class="deal-badge">-25%</span>
+              <button type="button" class="wishlist-btn" aria-label="Add Gold Trim Evening Abaya to wishlist">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+              </button>
+              <img src="assets/images/products/p2.jpg" alt="Gold Trim Evening Abaya" />
+            </div>
+            <div class="p-3 mt-auto text-center">
+              <div class="product-title text-truncate mb-1">Gold Trim Evening Abaya</div>
+              <div class="d-flex align-items-center justify-content-center gap-2 mb-1">
+                <span class="price-text">SAR 315</span>
+                <span class="price-old small text-muted text-decoration-line-through">SAR 420</span>
+              </div>
+              <div class="rating mb-3" aria-label="5 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+              </div>
+              <button type="button" class="btn btn-dark-cta add-to-cart" data-product="Gold Trim Evening Abaya"
+                data-price="315">
+                <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                <span data-i18n="add_to_cart">Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3 product-item" data-title="Festive Kids Thobe Set">
+          <div class="product-card h-100 d-flex flex-column">
+            <div class="product-thumb position-relative">
+              <span class="deal-badge">-15%</span>
+              <button type="button" class="wishlist-btn" aria-label="Add Festive Kids Thobe Set to wishlist">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+              </button>
+              <img src="assets/images/products/p3.jpg" alt="Festive Kids Thobe Set" />
+            </div>
+            <div class="p-3 mt-auto text-center">
+              <div class="product-title text-truncate mb-1">Festive Kids Thobe Set</div>
+              <div class="d-flex align-items-center justify-content-center gap-2 mb-1">
+                <span class="price-text">SAR 128</span>
+                <span class="price-old small text-muted text-decoration-line-through">SAR 150</span>
+              </div>
+              <div class="rating mb-3" aria-label="4.5 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-half" aria-hidden="true"></i>
+              </div>
+              <button type="button" class="btn btn-dark-cta add-to-cart" data-product="Festive Kids Thobe Set"
+                data-price="128">
+                <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                <span data-i18n="add_to_cart">Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3 product-item" data-title="Embroidered Girls Eid Dress">
+          <div class="product-card h-100 d-flex flex-column">
+            <div class="product-thumb position-relative">
+              <span class="deal-badge">-20%</span>
+              <button type="button" class="wishlist-btn" aria-label="Add Embroidered Girls Eid Dress to wishlist">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+              </button>
+              <img src="assets/images/products/p4.jpg" alt="Embroidered Girls Eid Dress" />
+            </div>
+            <div class="p-3 mt-auto text-center">
+              <div class="product-title text-truncate mb-1">Embroidered Girls Eid Dress</div>
+              <div class="d-flex align-items-center justify-content-center gap-2 mb-1">
+                <span class="price-text">SAR 144</span>
+                <span class="price-old small text-muted text-decoration-line-through">SAR 180</span>
+              </div>
+              <div class="rating mb-3" aria-label="4 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star" aria-hidden="true"></i>
+              </div>
+              <button type="button" class="btn btn-dark-cta add-to-cart" data-product="Embroidered Girls Eid Dress"
+                data-price="144">
+                <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                <span data-i18n="add_to_cart">Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-3">
+    <div class="container">
+      <div class="trust-strip rounded-3">
+        <div class="trust-strip__item">
+          <svg class="trust-strip__svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l7 3v6c0 5-3.2 7.9-7 9-3.8-1.1-7-4-7-9V6l7-3z" />
+            <path d="M9.2 12.2l1.9 1.9 3.8-4" />
+          </svg>
+          <span class="trust-strip__text" data-i18n="trust_payment">Secure<br />Payment</span>
+        </div>
+
+        <span class="trust-strip__divider" aria-hidden="true"></span>
+
+        <div class="trust-strip__item">
+          <svg class="trust-strip__svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 17H5V6h9v11z" />
+            <path d="M14 10h4l3 3v4h-7v-7z" />
+            <circle cx="7.5" cy="17.5" r="1.7" />
+            <circle cx="18.5" cy="17.5" r="1.7" />
+          </svg>
+          <span class="trust-strip__text" data-i18n="trust_delivery">Fast &amp; Reliable<br />Delivery</span>
+        </div>
+
+        <span class="trust-strip__divider" aria-hidden="true"></span>
+
+        <div class="trust-strip__item">
+          <svg class="trust-strip__svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 0 0-15.5-6.3L3 8" />
+            <path d="M3 3v5h5" />
+            <path d="M3 12a9 9 0 0 0 15.5 6.3L21 16" />
+            <path d="M21 21v-5h-5" />
+          </svg>
+          <span class="trust-strip__text" data-i18n="trust_returns">Easy Returns</span>
+        </div>
+
+        <span class="trust-strip__divider" aria-hidden="true"></span>
+
+        <div class="trust-strip__item">
+          <svg class="trust-strip__svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
+            <rect x="3" y="12" width="3.5" height="6" rx="1.5" />
+            <rect x="17.5" y="12" width="3.5" height="6" rx="1.5" />
+            <path d="M18 18v1a2 2 0 0 1-2 2h-3" />
+          </svg>
+          <span class="trust-strip__text" data-i18n="trust_support">Dedicated<br />Customer Support</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="py-5">
+    <div class="container">
+      <h2 class="section-heading text-center mb-4" data-i18n="testimonials_title">What Our Customers Say</h2>
+
+      <div class="anz-testimonials-wrap position-relative">
+        <button type="button" class="anz-t-arrow anz-t-arrow--prev" id="testimonialPrev"
+          aria-label="Previous testimonials">
+          <i class="bi bi-chevron-left" aria-hidden="true"></i>
+        </button>
+
+        <div class="row g-3" id="testimonialsRow">
+          <div class="col-md-4 testimonial-slide">
+            <div class="testimonial-card p-3 p-lg-4 h-100 d-flex align-items-center gap-3">
+              <img
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=256&q=80"
+                alt="Customer AM" class="avatar-img" />
+              <div class="min-w-0">
+                <p class="testimonial-quote mb-1" data-i18n="t1_quote">"Excellent quality and fast delivery. Anzarasa is
+                  my first choice!"</p>
+                <div class="rating small" aria-label="5 out of 5 stars">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 testimonial-slide">
+            <div class="testimonial-card p-3 p-lg-4 h-100 d-flex align-items-center gap-3">
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=256&q=80"
+                alt="Customer SA" class="avatar-img" />
+              <div class="min-w-0">
+                <p class="testimonial-quote mb-1" data-i18n="t2_quote">"Beautiful designs and premium fabric."</p>
+                <div class="rating small" aria-label="5 out of 5 stars">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 testimonial-slide">
+            <div class="testimonial-card p-3 p-lg-4 h-100 d-flex align-items-center gap-3">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=256&q=80"
+                alt="Customer KR" class="avatar-img" />
+              <div class="min-w-0">
+                <p class="testimonial-quote mb-1" data-i18n="t3_quote">"My son loves his thobe. Highly recommended!"</p>
+                <div class="rating small" aria-label="5 out of 5 stars">
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                  <i class="bi bi-star-fill" aria-hidden="true"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="anz-t-arrow anz-t-arrow--next" id="testimonialNext" aria-label="Next testimonials">
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+ <footer id="footer" class="site-footer text-light pt-4">
+    <div class="container pb-3">
+      <div class="row g-0 anz-footer__grid">
+        <!-- Brand -->
+        <div class="col-lg-3 anz-footer__col">
+          <div class="anz-footer__brand">
+            <svg class="anz-logo-svg mb-1" width="56" height="44" viewBox="0 0 48 38" fill="none" aria-hidden="true">
+              <path d="M6 32C6 16 14 7 24 7C34 7 42 16 42 32" stroke="#a68232" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M13 32C13 20 18 11 24 7C30 11 35 20 35 32" stroke="#a68232" stroke-width="2" stroke-linecap="round" />
+              <path d="M24 7V32" stroke="#a68232" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <div class="brand-name text-gold fs-2 lh-1 mb-1">ANZARASA</div>
+            <p class="small text-light-emphasis mb-0" data-i18n="footer_tagline">Modest Fashion for a Better You</p>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-6 col-lg-2 anz-footer__col">
+          <h6 class="text-white fw-semibold mb-3" data-i18n="footer_quick_links">Quick Links</h6>
+          <ul class="list-unstyled small footer-links mb-0">
+            <li><a href="#" data-i18n="nav_home">Home</a></li>
+            <li><a href="#categories" data-i18n="cat_men">Men's Thobes</a></li>
+            <li><a href="#categories" data-i18n="cat_women">Women's Abayas</a></li>
+            <li><a href="#categories" data-i18n="cat_kids">Kids Collection</a></li>
+            <li><a href="#testimonials" data-i18n="nav_about">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Care -->
+        <div class="col-6 col-lg-2 anz-footer__col">
+          <h6 class="text-white fw-semibold mb-3" data-i18n="footer_care">Customer Care</h6>
+          <ul class="list-unstyled small footer-links mb-0">
+            <li><a href="#footer" data-i18n="nav_contact">Contact Us</a></li>
+            <li><a href="#footer" data-i18n="footer_shipping">Shipping Policy</a></li>
+            <li><a href="#footer" data-i18n="footer_returns">Return Policy</a></li>
+            <li><a href="#footer" data-i18n="footer_faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Stay Connected -->
+        <div class="col-lg-2 anz-footer__col">
+          <h6 class="text-white fw-semibold mb-1" data-i18n="footer_connect">Stay Connected</h6>
+          <div class="small text-gold mb-3" data-i18n="footer_follow">Follow Us</div>
+          <div class="d-flex align-items-center gap-2 anz-social-row">
+            <a href="#" class="anz-social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="anz-social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="anz-social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="anz-social-btn" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+
+        <!-- WhatsApp -->
+        <div class="col-lg-3 anz-footer__col">
+          <div class="anz-whatsapp-inline d-flex align-items-center gap-3 pt-4">
+            <i class="bi bi-whatsapp anz-whatsapp-icon" aria-hidden="true"></i>
+            <div>
+              <div class="small fw-medium text-white lh-sm mb-2" data-i18n="footer_whatsapp">Chat with Us<br />on WhatsApp</div>
+              <a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="btn btn-sm btn-gold px-3">
+                <span data-i18n="nav_contact">Contact Us</span> &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="anz-footer__bottom py-3 small">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <span data-i18n="footer_rights">&copy; 2026 Anzarasa. All Rights Reserved.</span>
+        <span class="d-inline-flex align-items-center gap-2">
+          <span data-i18n="footer_trust_note">Your Trusted Modest Fashion Store in Saudi Arabia</span>
+          <span class="anz-ksa-badge" aria-label="Saudi Arabia">KSA</span>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title" id="cartOffcanvasLabel">Shopping Cart</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsList" class="flex-grow-1 small"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between fw-bold mb-3">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">SAR 0</span>
+        </div>
+        <button type="button" class="btn btn-gold w-100" id="clearCartBtn">Clear Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="cartToast" class="toast align-items-center text-bg-dark border-0" role="alert">
+      <div class="d-flex">
+        <div class="toast-body" id="toastMessage">Added to cart</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
