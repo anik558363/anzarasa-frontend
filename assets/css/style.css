@@ -301,7 +301,7 @@ html[lang="ar"] .brand-name {
 .anz-hero__sub {
   font-size: 1.05rem;
   line-height: 1.45;
-  color: #38322c;
+  color: #030303;
   margin-bottom: 24px;
 }
 
@@ -390,15 +390,7 @@ html[dir="rtl"] .anz-hero__bg {
   object-position: 22% 20%;
 }
 
-html[dir="rtl"] .anz-hero__slide::after {
-  background: linear-gradient(
-    270deg,
-    rgba(248, 243, 234, 0.96) 0%,
-    rgba(248, 243, 234, 0.82) 42%,
-    rgba(248, 243, 234, 0.12) 68%,
-    rgba(248, 243, 234, 0) 100%
-  );
-}
+
 
 /* Categories */
 .cat-card {
@@ -466,15 +458,7 @@ html[dir="rtl"] .cat-card__img {
   object-position: 18% 18%;
 }
 
-html[dir="rtl"] .cat-overlay {
-  background: linear-gradient(
-    270deg,
-    rgba(248, 243, 234, 0.97) 0%,
-    rgba(248, 243, 234, 0.88) 52%,
-    rgba(248, 243, 234, 0.18) 78%,
-    rgba(248, 243, 234, 0) 100%
-  );
-}
+
 
 /* Products & Hot Deals */
 .section-heading {
