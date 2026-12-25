@@ -58,10 +58,9 @@ html[lang="ar"] .brand-name {
 .anz-topbar__inner {
   max-width: 1320px;
   margin: 0 auto;
-  padding: 10px 24px;
+  padding: 16px 40px;
   display: flex;
-  align-items: center;
-  justify-content: center;
+
   position: relative;
   gap: 12px;
   flex-wrap: wrap;
@@ -214,7 +213,7 @@ html[lang="ar"] .brand-name {
 
 .anz-hero__slide {
   position: relative;
-  min-height: 560px;
+  min-height: 700px;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -828,6 +827,7 @@ html[dir="rtl"] .cat-overlay {
 }
 
 /* Responsive */
+
 
 @media (min-width: 1800px) {
   .container {
