@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — Anzarasa Modest Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link id="bootstrap-css" rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .anz-shop-header {
+      background: #faf8f4;
+      border-bottom: 1px solid rgba(166, 130, 50, 0.2);
+    }
+
+    .anz-shop-title {
+      font-family: "Playfair Display", Georgia, serif;
+      color: #1f1f1f;
+    }
+
+    .anz-filter-card {
+      background: #ffffff;
+      border: 1px solid rgba(166, 130, 50, 0.22);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .anz-filter-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #1f1f1f;
+      margin-bottom: 8px;
+    }
+
+    .anz-chip-btn {
+      border: 1px solid #d8cfc0;
+      background: #ffffff;
+      color: #1f1f1f;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      transition: all 0.2s ease;
+    }
+
+    .anz-chip-btn.is-active,
+    .anz-chip-btn:hover {
+      background: #a68232;
+      border-color: #a68232;
+      color: #ffffff;
+    }
+
+    .anz-price-old {
+      font-size: 0.82rem;
+      color: #8a857b;
+      text-decoration: line-through;
+    }
+
+    .anz-deal-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 2;
+      background: #a68232;
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="anz-topbar">
+    <div class="anz-topbar__inner">
+      <div class="anz-topbar__features">
+        <span class="anz-topbar__item">
+          <i class="bi bi-truck" aria-hidden="true"></i>
+          <span data-i18n="top_quality">Premium Quality</span>
+        </span>
+        <span class="anz-topbar__divider" aria-hidden="true">|</span>
+        <span class="anz-topbar__item">
+          <i class="bi bi-shield-check" aria-hidden="true"></i>
+          <span data-i18n="top_payment">Secure Payment</span>
+        </span>
+        <span class="anz-topbar__divider" aria-hidden="true">|</span>
+        <span class="anz-topbar__item">
+          <i class="bi bi-headset" aria-hidden="true"></i>
+          <span data-i18n="top_support">Dedicated Support</span>
+        </span>
+      </div>
+
+      <div class="anz-lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="anz-lang-switch__btn is-active" data-lang="en">English</button>
+        <span class="anz-lang-switch__sep">|</span>
+        <button type="button" class="anz-lang-switch__btn" data-lang="ar">العربية</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="sticky-top bg-white shadow-sm anz-header">
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container anz-header__inner">
+        <a class="navbar-brand d-flex align-items-center gap-2 me-0" href="index.html">
+          <svg class="anz-logo-svg" width="44" height="36" viewBox="0 0 48 38" fill="none" aria-hidden="true">
+            <path d="M6 32C6 16 14 7 24 7C34 7 42 16 42 32" stroke="#a68232" stroke-width="2.4"
+              stroke-linecap="round" />
+            <path d="M13 32C13 20 18 11 24 7C30 11 35 20 35 32" stroke="#a68232" stroke-width="2"
+              stroke-linecap="round" />
+            <path d="M24 7V32" stroke="#a68232" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <span class="brand-name">ANZARASA</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html" data-i18n="nav_home">Home</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active-pill" href="shop.html" data-bs-toggle="dropdown"
+                data-i18n="nav_men">Men</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="shop.html?category=men" data-i18n="nav_thobes">Thobes</a></li>
+                <li><a class="dropdown-item" href="shop.html?category=men" data-i18n="nav_bishts">Bishts</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="shop.html" data-bs-toggle="dropdown"
+                data-i18n="nav_women">Women</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="shop.html?category=women" data-i18n="nav_abayas">Abayas</a></li>
+                <li><a class="dropdown-item" href="shop.html?category=women" data-i18n="nav_hijabs">Hijabs &amp; Sets</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html?category=kids" data-i18n="nav_kids">Kids</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#testimonials" data-i18n="nav_about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#footer" data-i18n="nav_contact">Contact Us</a>
+            </li>
+          </ul>
+
+          <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+            <form class="anz-search" onsubmit="return false;">
+              <input id="searchInput" type="search" class="anz-search__input" placeholder="Search for products..."
+                data-i18n-placeholder="search_placeholder" />
+              <button class="anz-search__btn" type="button" aria-label="Search">
+                <i class="bi bi-search"></i>
+              </button>
+            </form>
+
+            <a href="#" class="anz-icon-link" aria-label="Account">
+              <i class="bi bi-person"></i>
+            </a>
+
+            <button type="button" class="anz-icon-link position-relative" id="cartBtn" data-bs-toggle="offcanvas"
+              data-bs-target="#cartOffcanvas" aria-label="Cart">
+              <i class="bi bi-cart3"></i>
+              <span class="cart-badge" id="cartCount">0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="anz-shop-header py-4">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="small mb-2">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none text-muted">Home</a></li>
+          <li class="breadcrumb-item active text-dark" aria-current="page">Shop</li>
+        </ol>
+      </nav>
+      <div class="d-flex flex-wrap align-items-end justify-content-between gap-2">
+        <div>
+          <h1 class="anz-shop-title mb-1">Modest Fashion Collection</h1>
+          <p class="text-muted small mb-0">Thobes, Abayas, Bishts &amp; Kids Wear crafted for everyday comfort</p>
+        </div>
+        <div class="small text-muted" id="shopResultsCount">Showing 8 products</div>
+      </div>
+    </div>
+  </section>
+
+  <main class="py-4 pb-5">
+    <div class="container">
+      <div class="row g-4">
+        <aside class="col-lg-3">
+          <div class="anz-filter-card sticky-lg-top" style="top: 96px;">
+            <div class="mb-4">
+              <div class="anz-filter-label">Categories</div>
+              <div class="d-flex flex-wrap gap-2" id="categoryFilters">
+                <button type="button" class="anz-chip-btn is-active" data-category="all">All</button>
+                <button type="button" class="anz-chip-btn" data-category="men">Men</button>
+                <button type="button" class="anz-chip-btn" data-category="women">Women</button>
+                <button type="button" class="anz-chip-btn" data-category="kids">Kids</button>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <div class="anz-filter-label">Max Price (SAR)</div>
+              <input type="range" class="form-range" id="priceRange" min="100" max="500" step="10" value="500" />
+              <div class="d-flex justify-content-between small text-muted">
+                <span>SAR 100</span>
+                <span id="priceRangeValue">Up to SAR 500</span>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="dealsOnlyCheck" />
+                <label class="form-check-label small" for="dealsOnlyCheck">Hot Deals Only</label>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <div class="anz-filter-label">Sort By</div>
+              <select class="form-select form-select-sm" id="sortSelect" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating-desc">Highest Rated</option>
+              </select>
+            </div>
+
+            <button type="button" class="btn btn-outline-secondary btn-sm w-100" id="resetFiltersBtn">
+              Reset Filters
+            </button>
+          </div>
+        </aside>
+
+        <div class="col-lg-9">
+          <div class="row g-3" id="shopGrid"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="footer" class="site-footer text-light pt-4">
+    <div class="container pb-3">
+      <div class="row g-0 anz-footer__grid">
+        <div class="col-lg-3 anz-footer__col">
+          <div class="anz-footer__brand">
+            <svg class="anz-logo-svg mb-1" width="56" height="44" viewBox="0 0 48 38" fill="none" aria-hidden="true">
+              <path d="M6 32C6 16 14 7 24 7C34 7 42 16 42 32" stroke="#a68232" stroke-width="2.4"
+                stroke-linecap="round" />
+              <path d="M13 32C13 20 18 11 24 7C30 11 35 20 35 32" stroke="#a68232" stroke-width="2"
+                stroke-linecap="round" />
+              <path d="M24 7V32" stroke="#a68232" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <div class="brand-name text-gold fs-2 lh-1 mb-1">ANZARASA</div>
+            <p class="small text-light-emphasis mb-0" data-i18n="footer_tagline">Modest Fashion for a Better You</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2 anz-footer__col">
+          <h6 class="text-white fw-semibold mb-3" data-i18n="footer_quick_links">Quick Links</h6>
+          <ul class="list-unstyled small footer-links mb-0">
+            <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+            <li><a href="shop.html?category=men" data-i18n="cat_men">Men's Thobes</a></li>
+            <li><a href="shop.html?category=women" data-i18n="cat_women">Women's Abayas</a></li>
+            <li><a href="shop.html?category=kids" data-i18n="cat_kids">Kids Collection</a></li>
+            <li><a href="index.html#testimonials" data-i18n="nav_about">About Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2 anz-footer__col">
+          <h6 class="text-white fw-semibold mb-3" data-i18n="footer_care">Customer Care</h6>
+          <ul class="list-unstyled small footer-links mb-0">
+            <li><a href="#footer" data-i18n="nav_contact">Contact Us</a></li>
+            <li><a href="#footer" data-i18n="footer_shipping">Shipping Policy</a></li>
+            <li><a href="#footer" data-i18n="footer_returns">Return Policy</a></li>
+            <li><a href="#footer" data-i18n="footer_faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 anz-footer__col">
+          <h6 class="text-white fw-semibold mb-1" data-i18n="footer_connect">Stay Connected</h6>
+          <div class="small text-gold mb-3" data-i18n="footer_follow">Follow Us</div>
+          <div class="d-flex align-items-center gap-2 anz-social-row">
+            <a href="#" class="anz-social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="anz-social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="anz-social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="anz-social-btn" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-3 anz-footer__col">
+          <div class="anz-whatsapp-inline d-flex align-items-center gap-3 pt-4">
+            <i class="bi bi-whatsapp anz-whatsapp-icon" aria-hidden="true"></i>
+            <div>
+              <div class="small fw-medium text-white lh-sm mb-2" data-i18n="footer_whatsapp">Chat with Us<br />on
+                WhatsApp</div>
+              <a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="btn btn-sm btn-gold px-3">
+                <span data-i18n="nav_contact">Contact Us</span> &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="anz-footer__bottom py-3 small">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <span data-i18n="footer_rights">&copy; 2026 Anzarasa. All Rights Reserved.</span>
+        <span class="d-inline-flex align-items-center gap-2">
+          <span data-i18n="footer_trust_note">Your Trusted Modest Fashion Store in Saudi Arabia</span>
+          <span class="anz-ksa-badge" aria-label="Saudi Arabia">KSA</span>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title" id="cartOffcanvasLabel">Shopping Cart</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsList" class="flex-grow-1 small"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between fw-bold mb-3">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">SAR 0</span>
+        </div>
+        <button type="button" class="btn btn-gold w-100" id="clearCartBtn">Clear Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="cartToast" class="toast align-items-center text-bg-dark border-0" role="alert">
+      <div class="d-flex">
+        <div class="toast-body" id="toastMessage">Added to cart</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    (function () {
+      const PRODUCTS = [
+        { title: "Classic White Thobe", category: "men", price: 240, oldPrice: null, rating: 4.5, img: "assets/images/products/p1.jpg", deal: false },
+        { title: "Royal Saudi Bisht", category: "men", price: 240, oldPrice: 300, rating: 4.5, img: "assets/images/products/p1.jpg", deal: true },
+        { title: "Embroidered Black Abaya", category: "women", price: 380, oldPrice: null, rating: 5, img: "assets/images/products/p2.jpg", deal: false },
+        { title: "Gold Trim Evening Abaya", category: "women", price: 315, oldPrice: 420, rating: 5, img: "assets/images/products/p2.jpg", deal: true },
+        { title: "Junior Royal Thobe", category: "kids", price: 145, oldPrice: null, rating: 4.5, img: "assets/images/products/p3.jpg", deal: false },
+        { title: "Festive Kids Thobe Set", category: "kids", price: 128, oldPrice: 150, rating: 4.5, img: "assets/images/products/p3.jpg", deal: true },
+        { title: "Dusty Mauve Kids Dress", category: "kids", price: 160, oldPrice: null, rating: 4, img: "assets/images/products/p4.jpg", deal: false },
+        { title: "Embroidered Girls Eid Dress", category: "kids", price: 144, oldPrice: 180, rating: 4, img: "assets/images/products/p4.jpg", deal: true }
+      ];
+
+      const params = new URLSearchParams(window.location.search);
+      const state = {
+        category: params.get("category") || "all",
+        maxPrice: 500,
+        dealsOnly: false,
+        sort: "featured",
+        search: ""
+      };
+
+      const gridEl = document.getElementById("shopGrid");
+      const countEl = document.getElementById("shopResultsCount");
+      const rangeEl = document.getElementById("priceRange");
+      const rangeValEl = document.getElementById("priceRangeValue");
+      const dealsEl = document.getElementById("dealsOnlyCheck");
+      const sortEl = document.getElementById("sortSelect");
+      const searchEl = document.getElementById("searchInput");
+
+      function renderStars(rating) {
+        const full = Math.floor(rating);
+        const half = rating % 1 >= 0.5;
+        let html = "";
+        for (let i = 0; i < full; i++) html += '<i class="bi bi-star-fill" aria-hidden="true"></i>';
+        if (half) html += '<i class="bi bi-star-half" aria-hidden="true"></i>';
+        const empty = 5 - full - (half ? 1 : 0);
+        for (let i = 0; i < empty; i++) html += '<i class="bi bi-star" aria-hidden="true"></i>';
+        return html;
+      }
+
+      function syncChips() {
+        document.querySelectorAll("#categoryFilters .anz-chip-btn").forEach((btn) => {
+          btn.classList.toggle("is-active", btn.dataset.category === state.category);
+        });
+      }
+
+      function renderGrid() {
+        let items = PRODUCTS.filter((p) => {
+          if (state.category !== "all" && p.category !== state.category) return false;
+          if (p.price > state.maxPrice) return false;
+          if (state.dealsOnly && !p.deal) return false;
+          if (state.search && !p.title.toLowerCase().includes(state.search.toLowerCase())) return false;
+          return true;
+        });
+
+        if (state.sort === "price-asc") items.sort((a, b) => a.price - b.price);
+        else if (state.sort === "price-desc") items.sort((a, b) => b.price - a.price);
+        else if (state.sort === "rating-desc") items.sort((a, b) => b.rating - a.rating);
+
+        countEl.textContent = `Showing ${items.length} products`;
+
+        if (!items.length) {
+          gridEl.innerHTML = '<div class="col-12"><div class="anz-filter-card text-center text-muted py-5">No products match your filters.</div></div>';
+          return;
+        }
+
+        gridEl.innerHTML = items.map((p) => `
+          <div class="col-6 col-md-4 product-item" data-title="${p.title}">
+            <div class="product-card h-100 d-flex flex-column">
+              <div class="product-thumb position-relative">
+                ${p.deal ? '<span class="deal-badge anz-deal-tag">Sale</span>' : ""}
+                <button type="button" class="wishlist-btn" aria-label="Add ${p.title} to wishlist">
+                  <i class="bi bi-heart" aria-hidden="true"></i>
+                </button>
+                <a href="product-details.html" class="d-block w-100 h-100">
+                  <img src="${p.img}" alt="${p.title}" />
+                </a>
+              </div>
+              <div class="p-3 mt-auto text-center">
+                <a href="product-details.html" class="text-decoration-none">
+                  <div class="product-title text-truncate mb-1">${p.title}</div>
+                </a>
+                <div class="d-flex align-items-center justify-content-center gap-2 mb-1">
+                  <span class="price-text">SAR ${p.price}</span>
+                  ${p.oldPrice ? `<span class="anz-price-old">SAR ${p.oldPrice}</span>` : ""}
+                </div>
+                <div class="rating mb-3">${renderStars(p.rating)}</div>
+                <button type="button" class="btn btn-dark-cta add-to-cart" data-product="${p.title}" data-price="${p.price}">
+                  <i class="bi bi-cart-plus me-1" aria-hidden="true"></i>
+                  <span data-i18n="add_to_cart">Add to Cart</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      document.querySelectorAll("#categoryFilters .anz-chip-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.category = btn.dataset.category;
+          syncChips();
+          renderGrid();
+        });
+      });
+
+      rangeEl.addEventListener("input", () => {
+        state.maxPrice = Number(rangeEl.value);
+        rangeValEl.textContent = `Up to SAR ${state.maxPrice}`;
+        renderGrid();
+      });
+
+      dealsEl.addEventListener("change", () => {
+        state.dealsOnly = dealsEl.checked;
+        renderGrid();
+      });
+
+      sortEl.addEventListener("change", () => {
+        state.sort = sortEl.value;
+        renderGrid();
+      });
+
+      searchEl.addEventListener("input", () => {
+        state.search = searchEl.value.trim();
+        renderGrid();
+      });
+
+      document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+        state.category = "all";
+        state.maxPrice = 500;
+        state.dealsOnly = false;
+        state.sort = "featured";
+        state.search = "";
+        rangeEl.value = "500";
+        rangeValEl.textContent = "Up to SAR 500";
+        dealsEl.checked = false;
+        sortEl.value = "featured";
+        searchEl.value = "";
+        syncChips();
+        renderGrid();
+      });
+
+      syncChips();
+      renderGrid();
+    })();
+  </script>
+</body>
+
+</html>
